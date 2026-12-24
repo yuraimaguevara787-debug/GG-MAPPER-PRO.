@@ -19,7 +19,7 @@ object FreeFireControls {
         GameControl("Pular", "Espaço", KeyEvent.KEYCODE_SPACE, .94f, .61f, "Movimento"),
         GameControl("Agachar", "C", KeyEvent.KEYCODE_C, .86f, .73f, "Movimento"),
         GameControl("Deitar", "Z", KeyEvent.KEYCODE_Z, .80f, .73f, "Movimento"),
-        GameControl("Correr", "Shift", KeyEvent.KEYCODE_LEFT_SHIFT, .22f, .80f, "Movimento"),
+        GameControl("Correr", "Shift", KeyEvent.KEYCODE_SHIFT_LEFT, .22f, .80f, "Movimento"),
         GameControl("Interagir / entrar", "F", KeyEvent.KEYCODE_F, .70f, .62f, "Interação"),
         GameControl("Pegar item", "E", KeyEvent.KEYCODE_E, .67f, .55f, "Interação"),
         GameControl("Mochila", "B", KeyEvent.KEYCODE_B, .96f, .20f, "Interface"),
