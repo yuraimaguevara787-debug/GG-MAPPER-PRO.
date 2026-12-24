@@ -4,7 +4,6 @@ on:
   push:
     paths:
       - "gg-mapper-pro-android-source-0.8.0.zip"
-      - ".github/workflows/android.yml"
   workflow_dispatch:
 
 permissions:
